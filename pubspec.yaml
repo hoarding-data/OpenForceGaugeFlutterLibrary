@@ -1,4 +1,5 @@
-name: open_force_gauge
+name: open_force_gauge_flutter
+repository: https://github.com/hoarding-data/OpenForceGaugeFlutterLibrary
 description: >-
   Application-neutral Flutter client for Tindeq Progressor-compatible BLE
   force gauges, using universal_ble.
