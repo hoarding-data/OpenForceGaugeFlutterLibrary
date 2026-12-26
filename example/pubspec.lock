@@ -171,7 +171,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.18.0"
-  open_force_gauge:
+  open_force_gauge_flutter:
     dependency: "direct main"
     description:
       path: ".."

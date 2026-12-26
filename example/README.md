@@ -2,7 +2,7 @@
 
 A diagnostic app for manually exercising discovery, connection, tare,
 calibration, acquisition, and disconnect behavior from the
-`open_force_gauge` package.
+`open_force_gauge_flutter` package.
 
 ## Getting Started
 

@@ -2,11 +2,11 @@ import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:open_force_gauge/open_force_gauge.dart';
-import 'package:open_force_gauge/src/force_gauge_client.dart'
+import 'package:open_force_gauge_flutter/open_force_gauge_flutter.dart';
+import 'package:open_force_gauge_flutter/src/force_gauge_client.dart'
     show createForceGaugeClientForTesting;
-import 'package:open_force_gauge/src/protocol/progressor_uuids.dart';
-import 'package:open_force_gauge/src/transport/ble_transport.dart';
+import 'package:open_force_gauge_flutter/src/protocol/progressor_uuids.dart';
+import 'package:open_force_gauge_flutter/src/transport/ble_transport.dart';
 
 import 'support/fake_ble_transport.dart';
 

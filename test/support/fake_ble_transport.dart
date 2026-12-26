@@ -3,9 +3,9 @@
 import 'dart:async';
 import 'dart:typed_data';
 
-import 'package:open_force_gauge/src/models/gauge_state.dart';
-import 'package:open_force_gauge/src/protocol/progressor_uuids.dart';
-import 'package:open_force_gauge/src/transport/ble_transport.dart';
+import 'package:open_force_gauge_flutter/src/models/gauge_state.dart';
+import 'package:open_force_gauge_flutter/src/protocol/progressor_uuids.dart';
+import 'package:open_force_gauge_flutter/src/transport/ble_transport.dart';
 
 final class FakeBleTransport implements BleTransport {
   final scanController = StreamController<TransportScanResult>.broadcast();

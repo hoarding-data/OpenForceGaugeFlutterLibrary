@@ -1,4 +1,4 @@
-# open_force_gauge
+# open_force_gauge_flutter
 
 An application-neutral Flutter client for discovering, connecting to, and
 receiving calibrated force samples from Tindeq Progressor-compatible BLE force
@@ -42,7 +42,7 @@ publication:
 
 ```yaml
 dependencies:
-  open_force_gauge: ^0.2.0
+  open_force_gauge_flutter: ^0.2.0
 ```
 
 The package requires Dart 3.3+, Flutter 3.19+, and
@@ -59,7 +59,7 @@ the hardware finished taring or began/stopped acquisition.
 ```dart
 import 'dart:async';
 
-import 'package:open_force_gauge/open_force_gauge.dart';
+import 'package:open_force_gauge_flutter/open_force_gauge_flutter.dart';
 
 Future<void> captureFor(Duration duration) async {
   final client = ForceGaugeClient();

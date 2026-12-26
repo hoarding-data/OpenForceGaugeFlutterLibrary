@@ -1,14 +1,12 @@
 # Publication and release checklist
 
-The local release candidate uses provisional name `open_force_gauge`, version
+The local release candidate uses package name `open_force_gauge_flutter`, version
 `0.2.0`, and Apache-2.0. Do not publish until the owner approves the
 name, license, repository destination, publisher/account, and public visibility.
 
 1. Replace or add `homepage`, `repository`, and `issue_tracker` in
    `pubspec.yaml` only after their real public URLs exist.
-2. Confirm the package name on pub.dev at publication time. A web search on
-   2026-12-11 found no indexed `open_force_gauge` package, but that is not a
-   reservation or authoritative availability check.
+2. Confirm package name availability on pub.dev before publishing a new package.
 3. Replace the copyright placeholder in `LICENSE` with the owner-approved
    copyright holder/year.
 4. Confirm the publication-time OpenForceGaugeBLE tag still matches audited

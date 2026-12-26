@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:open_force_gauge/open_force_gauge.dart';
+import 'package:open_force_gauge_flutter/open_force_gauge_flutter.dart';
 
 void main() => runApp(const DiagnosticApp());
 

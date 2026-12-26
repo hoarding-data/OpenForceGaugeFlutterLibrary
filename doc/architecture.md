@@ -1,6 +1,6 @@
 # SDK architecture and lifecycle
 
-`open_force_gauge` has three deliberately separate layers:
+`open_force_gauge_flutter` has three deliberately separate layers:
 
 1. The pure-Dart Progressor codec owns UUIDs, command bytes, strict TLV
    validation, unit conversion, and immutable samples.

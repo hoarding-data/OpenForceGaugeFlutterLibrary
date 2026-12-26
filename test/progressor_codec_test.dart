@@ -2,9 +2,9 @@ import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:open_force_gauge/src/protocol/progressor_commands.dart';
-import 'package:open_force_gauge/src/protocol/progressor_decoder.dart';
-import 'package:open_force_gauge/src/protocol/progressor_uuids.dart';
+import 'package:open_force_gauge_flutter/src/protocol/progressor_commands.dart';
+import 'package:open_force_gauge_flutter/src/protocol/progressor_decoder.dart';
+import 'package:open_force_gauge_flutter/src/protocol/progressor_uuids.dart';
 
 void main() {
   group('verified constants and commands', () {
